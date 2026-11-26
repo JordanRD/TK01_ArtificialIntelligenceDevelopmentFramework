@@ -1,0 +1,12 @@
+[project]
+name = "tk01-artificialintelligencedevelopmentframework"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "openai>=3.60.0",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+]
